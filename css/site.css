@@ -524,6 +524,23 @@ a:focus-visible {
   transform: none;
 }
 
+/* Euro Balkan: due reel verticali (link a Instagram), centrati nella colonna come i due short di CLUSTER */
+@media (min-width: 861px) {
+  .project-reels .video-frame-short { grid-column: 2 / span 2; }
+  .project-reels .video-frame-short + .video-frame-short { grid-column: 4 / span 2; }
+}
+
+.cover-note {
+  position: absolute;
+  left: 0.7rem;
+  bottom: 0.7rem;
+  z-index: 1;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .reveal, .reveal.is-revealed { opacity: 1; transform: none; transition: none; }
   .nav-links a, .langs a, .links a, .contact-list a, .play-icon, .play-icon circle { transition: none; }
